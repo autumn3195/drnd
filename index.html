@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>단간론파 네버다이 — 등장인물</title>
+<style>
+:root{color-scheme:dark;--bg:#11131a;--panel:#1c202a;--line:#353b49;--text:#f3f4f7;--muted:#a4a9b7;--accent:#ef6789}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% -20%,#31232f 0,transparent 45%),var(--bg);color:var(--text);font-family:"Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+header{border-bottom:1px solid var(--line);background:#13151c}
+.header-inner{max-width:1050px;margin:auto;padding:21px 24px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.06em;font-size:clamp(17px,3vw,24px);white-space:nowrap}
+.brand-mark{width:7px;height:30px;background:var(--accent);transform:skew(-12deg)}
+.header-label{font-size:12px;color:var(--muted);white-space:nowrap}
+main{max-width:1050px;margin:0 auto;padding:25px 24px 36px}
+.heading{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:17px}
+h1{font-size:25px;letter-spacing:-.055em;margin:0}
+.count{font-size:13px;color:var(--muted)}
+.count strong{color:var(--accent)}
+.roster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.character{appearance:none;width:100%;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:inherit;cursor:pointer;padding:0;overflow:hidden;text-align:left;transition:border-color .18s,transform .18s,background .18s;font:inherit;position:relative}
+.character:hover,.character:focus-visible{border-color:var(--accent);background:#28222d;transform:translateY(-2px);outline:none}
+.portrait{height:clamp(72px,12vh,118px);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:repeating-linear-gradient(135deg,#ffffff03 0 1px,transparent 1px 12px),linear-gradient(135deg,#252a35,#171a23)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.slot{position:absolute;top:9px;left:11px;color:var(--muted);font-size:10px;letter-spacing:.09em;background:#171a23dd;padding:3px 5px;border-radius:3px;z-index:1}
+.placeholder{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border:1px dashed #575b69;border-radius:50%;color:#777c8c;font-weight:400;font-size:27px}
+.character.assigned .placeholder{border-color:#80556c;color:#bd7a94}
+.info{padding:10px 12px 11px;border-top:1px solid #323744;min-height:55px}
+.name{font-size:15px;font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.talent{color:var(--muted);font-size:11px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.assigned .talent{color:#f39ab0}
+.dialog{border:1px solid #555362;border-radius:12px;background:#191c25;color:var(--text);padding:0;width:min(700px,calc(100% - 30px));max-height:calc(100% - 30px);overflow:auto;box-shadow:0 24px 90px #0009}
+.dialog::backdrop{background:#07080dcc;backdrop-filter:blur(5px)}
+.dialog-top{padding:19px 22px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.dialog-top h2{font-size:19px;margin:0;letter-spacing:-.04em}
+.close{border:0;background:#333744;color:var(--text);font-size:24px;width:36px;height:36px;border-radius:6px;cursor:pointer;line-height:1}
+.close:hover,.close:focus-visible{background:#824054;outline:2px solid var(--accent)}
+.profile{display:grid;grid-template-columns:175px minmax(0,1fr);gap:22px;padding:22px;align-items:start}
+.profile-picture{height:220px;border:1px solid var(--line);border-radius:6px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#2b303d,#141821)}
+.profile-picture img{width:100%;height:100%;object-fit:contain}
+.profile-picture .placeholder{width:88px;height:88px;font-size:45px}
+.profile-table{margin:0;display:grid;grid-template-columns:130px minmax(0,1fr);font-size:14px}
+.profile-table dt,.profile-table dd{margin:0;padding:10px 0;border-bottom:1px solid var(--line);min-width:0;overflow-wrap:anywhere;white-space:pre-wrap}
+.profile-table dt{color:var(--muted);padding-right:10px}
+.profile-table dd{font-weight:600}
+.profile-table .blank{color:#777e8c;font-weight:400}
+@media(max-width:650px){.header-inner{padding:16px 12px}.header-label{display:none}main{padding:18px 12px}.roster{gap:6px}.portrait{height:76px}.slot{font-size:9px;top:5px;left:4px}.info{padding:8px 5px;min-height:50px}.name{font-size:12px}.talent{font-size:10px}.placeholder{width:36px;height:36px;font-size:20px}.profile{grid-template-columns:1fr;padding:16px;gap:14px}.profile-picture{height:140px}.profile-table{grid-template-columns:118px minmax(0,1fr)}.dialog-top{padding:14px 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="header-inner"><div class="brand"><span class="brand-mark" aria-hidden="true"></span>단간론파 네버다이</div><span class="header-label">등장인물 자료실</span></div></header>
+<main>
+<section aria-labelledby="roster-heading">
+<div class="heading"><h1 id="roster-heading">등장인물</h1><span class="count"><strong id="count">0</strong> / 16 재능 확정</span></div>
+<div id="roster" class="roster"></div>
+</section>
+</main>
+<dialog id="dialog" class="dialog" aria-labelledby="profile-title">
+<div class="dialog-top"><h2 id="profile-title">등장인물 정보</h2><button id="close" class="close" aria-label="닫기" type="button">×</button></div>
+<div class="profile"><div id="profile-picture" class="profile-picture"></div><dl class="profile-table" id="profile-table"></dl></div>
+</dialog>
+<script>
+"use strict";
+// 각 인물의 정보는 이 데이터에서 수정합니다. image는 같은 저장소 내 상대경로를 사용합니다.
+// 슬롯의 위치는 임시입니다. 이름, 신체 정보 등 확정되지 않은 값은 빈 문자열로 유지합니다.
+const characters = [
+  { talent: "초고교급 프로듀서" },
+  { talent: "초고교급 경호원" },
+  { talent: "초고교급 해커" },
+  {}, {}, {}, {},
+  {}, {}, {}, {},
+  {}, {}, {}, {}, {}
+].map(c => ({
+  name:"", talent:"", height:"", weight:"", chest:"", birthday:"",
+  bloodType:"", school:"", likes:"", dislikes:"", firstPerson:"", image:"",
+  ...c
+}));
+const fields = [
+  ["이름","name"],["재능","talent"],["신장","height"],["몸무게","weight"],
+  ["가슴둘레","chest"],["생일","birthday"],["혈액형","bloodType"],
+  ["편입 전 고등학교","school"],["좋아하는 것","likes"],
+  ["싫어하는 것","dislikes"],["1인칭","firstPerson"]
+];
+const roster=document.getElementById("roster");
+const dialog=document.getElementById("dialog");
+const profileTable=document.getElementById("profile-table");
+const profilePicture=document.getElementById("profile-picture");
+let lastCard=null;
+function textElement(tag,clazz,value){const el=document.createElement(tag);if(clazz)el.className=clazz;el.textContent=value;return el;}
+function placeholder(container){container.append(textElement("span","placeholder","?"));container.lastChild.setAttribute("aria-hidden","true");}
+function portrait(container,character){
+  if(!character.image){placeholder(container);return;}
+  const img=document.createElement("img");
+  img.alt=character.name ? character.name+"의 이미지":"등장인물 이미지";
+  img.addEventListener("error",()=>{img.remove();placeholder(container);},{once:true});
+  img.src=character.image;
+  container.append(img);
+}
+function openProfile(index,card){
+  const character=characters[index];
+  lastCard=card;
+  document.getElementById("profile-title").textContent=character.name||"등장인물 "+String(index+1).padStart(2,"0");
+  profilePicture.replaceChildren();
+  portrait(profilePicture,character);
+  profileTable.replaceChildren();
+  for(const [label,key] of fields){
+    profileTable.append(textElement("dt","",label),textElement("dd",character[key]?"":"blank",character[key]||"-"));
+  }
+  dialog.showModal();
+  document.getElementById("close").focus();
+}
+characters.forEach((character,index)=>{
+  const card=document.createElement("button");
+  card.type="button";
+  card.className="character"+(character.talent?" assigned":"");
+  card.setAttribute("aria-label","등장인물 "+(index+1)+", "+(character.name||"이름 미정")+", "+(character.talent||"재능 미정"));
+  const image=document.createElement("div");
+  image.className="portrait";
+  image.append(textElement("span","slot",String(index+1).padStart(2,"0")));
+  portrait(image,character);
+  const info=document.createElement("div");
+  info.className="info";
+  info.append(textElement("div","name",character.name||"이름 미정"),textElement("div","talent",character.talent||"재능 미정"));
+  card.append(image,info);
+  card.addEventListener("click",()=>openProfile(index,card));
+  roster.append(card);
+});
+document.getElementById("count").textContent=characters.filter(c=>c.talent).length;
+document.getElementById("close").addEventListener("click",()=>dialog.close());
+dialog.addEventListener("click",event=>{if(event.target!==dialog)return;const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();});
+dialog.addEventListener("close",()=>lastCard?.focus());
+</script>
+</body>
+</html>
